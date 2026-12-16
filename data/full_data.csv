@@ -19071,3 +19071,5 @@ station_id,num_bikes_available,num_bikes_disabled,num_docks_available,num_docks_
 464,1,0,19,0,1797314022.0,False,IN_SERVICE,1,1,1,,1,0,2026-12-15,02:55:19,Tuesday
 420,0,0,12,0,1797385372.0,False,IN_SERVICE,1,1,1,,0,0,2026-12-15,22:45:31,Tuesday
 464,1,0,19,0,1797385354.0,False,IN_SERVICE,1,1,1,,1,0,2026-12-15,22:45:31,Tuesday
+420,0,0,12,0,1797425860.0,False,IN_SERVICE,1,1,1,,0,0,2026-12-16,09:59:52,Wednesday
+464,0,0,20,0,1797425905.0,False,IN_SERVICE,1,1,1,,0,0,2026-12-16,09:59:52,Wednesday
